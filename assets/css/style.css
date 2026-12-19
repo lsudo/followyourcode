@@ -1464,6 +1464,33 @@ ul, ol { padding: 0; list-style: none; }
   text-wrap: pretty;
 }
 
+/* ---------- Side project (O nas) ---------- */
+.side-project { padding: 0 0 clamp(72px, 9vw, 130px); }
+.side-project .card {
+  max-width: 880px;
+  margin-inline: auto;
+}
+.side-project .kicker { color: var(--violet); }
+.side-project__title {
+  margin: .5em 0 .55em;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 720;
+  letter-spacing: -.03em;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+.side-project .card p + p { margin-top: 1em; }
+.side-project p a {
+  color: var(--violet);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+.side-project p a:hover { color: var(--violet-dark); }
+.side-project .btn { margin-top: clamp(24px, 3vw, 32px); }
+
 /* ---------- Not found ---------- */
 .notfound { padding-bottom: clamp(96px, 12vw, 180px); }
 .notfound__code {

@@ -7,13 +7,14 @@
 - Warsztaty ze sztucznej inteligencji prowadzimy dla młodzieży i dorosłych, także po angielsku dla grup międzynarodowych.
 - Pierwsze wydarzenie zorganizowaliśmy w 2023 roku.
 - Lokalizacja: Podkarpackie, Polska.
+- Poza zajęciami dla dzieci i młodzieży prowadzimy też Agentic Jams (https://agenticjams.com/): cykliczne spotkania w Rzeszowie dla wszystkich, którzy budują agentów AI: programistów, tech leadów i osób, które tworzą agentów do prowadzenia własnego biznesu, choć na co dzień nie programują. Format jamu: jeden dłuższy set headlinera, krótkie dema, lightning talki i open mic. To osobna inicjatywa dla dorosłych.
 - Kontakt: followyourcode@gmail.com, Instagram: https://www.instagram.com/followyourcode.pl/
 
 ## Strony
 
 - [Strona główna](https://www.followyourcode.pl/): misja, technologie, opinie nauczycieli i zaproszenie dla szkół
 - [Co robimy](https://www.followyourcode.pl/co-robimy/): oferta - warsztaty programowania, warsztaty ze sztucznej inteligencji, lekcje o zawodzie programisty i historii programowania, projekty edukacyjne
-- [O Nas](https://www.followyourcode.pl/o-nas/): kim jesteśmy i opinie nauczycieli o Naszych zajęciach
+- [O Nas](https://www.followyourcode.pl/o-nas/): kim jesteśmy, opinie nauczycieli o Naszych zajęciach i Agentic Jams - spotkania o agentach AI w Rzeszowie
 - [Kontakt](https://www.followyourcode.pl/kontakt/): jak się z Nami skontaktować i zaprosić Nas do szkoły
 - [Aktualności](https://www.followyourcode.pl/blog/): relacje z warsztatów i wydarzeń
 
